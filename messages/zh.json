@@ -1,0 +1,145 @@
+{
+  "metadata": {
+    "title": "音雾里音乐工作室 | 专业音乐教学与演出服务",
+    "description": "音雾里音乐工作室提供专业乐器教学、声乐培训、乐队排练指导及活动演出服务。让音乐融进你的生活。"
+  },
+  "nav": {
+    "about": "关于",
+    "services": "服务",
+    "team": "团队",
+    "contact": "联系",
+    "menuOpen": "打开菜单",
+    "menuClose": "关闭菜单"
+  },
+  "hero": {
+    "title": "音雾里",
+    "subtitle": "音雾里，让音乐融进你的生活。",
+    "studioName": "音雾里音乐工作室 Lost in Music Studio",
+    "cta": "探索我们的服务",
+    "scrollHint": "向下滚动"
+  },
+  "about": {
+    "label": "关于我们",
+    "title": "声音的诗意，始于雾中",
+    "p1": "我们相信音乐不只是技巧的堆叠，而是一种生活方式。在音雾里，每一段旋律都承载着情感，每一次练习都是与自我的对话。",
+    "p2": "我们提供专业的乐器教学和声乐培训，帮助每一位学员找到属于自己的声音。同时，我们也为各类活动提供高水准的乐队演出服务，用音乐点亮每一个重要时刻。",
+    "p3": "在这里，音乐不再遥远——它就像雾气一样，轻柔地环绕在你身边，融进你的日常。",
+    "photoAlt": "工作室照片",
+    "photoPlaceholder": "工作室照片 / Studio Photo",
+    "stats": {
+      "teachers": "资深导师",
+      "teachersNum": "5+",
+      "services": "项专业服务",
+      "servicesNum": "7",
+      "students": "名学员",
+      "studentsNum": "100+"
+    }
+  },
+  "services": {
+    "label": "我们的服务",
+    "title": "为你量身打造的音乐体验",
+    "items": {
+      "instrument": {
+        "title": "乐器教学",
+        "desc": "涵盖架子鼓、吉他、贝斯、乌克丽丽、钢琴等多种乐器，一对一定制课程。不论你是零基础新手还是进阶玩家，我们都能帮你找到属于你的演奏方式。"
+      },
+      "vocal": {
+        "title": "声乐培训",
+        "desc": "从气息控制到舞台表演，专业声乐导师为你量身定制训练方案。无论你想学流行、R&B 还是其他风格，我们陪你一步步释放声音的力量。"
+      },
+      "band": {
+        "title": "乐队排练指导",
+        "desc": "为乐手们提供专业排练空间和指导，支持乐队合排和分声部练习。让每一次排练都有收获，让你的乐队默契更上一层。"
+      },
+      "performance": {
+        "title": "活动演出",
+        "desc": "为婚礼、企业活动、音乐节等场合提供专业乐队演出服务。我们根据活动风格定制曲目，用高品质的现场音乐为你的活动增添灵魂。"
+      },
+      "recording": {
+        "title": "Demo 录制服务",
+        "desc": "提供简易 Demo 录音场地与技术支持。无论你是想录制个人作品小样还是乐队 Demo，这里是你实现创作的第一站。"
+      },
+      "songwriting": {
+        "title": "原创指导",
+        "desc": "从词曲创作到编曲制作，手把手指导你完成原创作品。我们帮你把脑海中的旋律，变成真正属于你的歌。"
+      },
+      "procurement": {
+        "title": "乐器代购",
+        "desc": "帮助学员挑选和代购适合的乐器，提供专业建议和渠道推荐。让你少走弯路，以合理的价格入手心仪的装备。"
+      }
+    }
+  },
+  "team": {
+    "label": "我们的团队",
+    "title": "用热爱和专业陪伴你的音乐旅程",
+    "members": {
+      "jeffrey": {
+        "name": "Jeffrey",
+        "role": "架子鼓导师",
+        "quote": "节奏是音乐的心跳，每一拍都有它的故事。"
+      },
+      "frank": {
+        "name": "Frank",
+        "role": "架子鼓导师",
+        "quote": "鼓棒落下的那一刻，世界只剩下律动。"
+      },
+      "miki": {
+        "name": "Miki",
+        "role": "声乐导师",
+        "quote": "你的声音，就是最独特的乐器。"
+      },
+      "adam": {
+        "name": "Adam",
+        "role": "吉他·贝斯·乌克丽丽导师",
+        "quote": "六根弦，无限可能。"
+      },
+      "cathy": {
+        "name": "Cathy",
+        "role": "钢琴导师",
+        "quote": "黑白键之间，藏着整个世界的色彩。"
+      }
+    }
+  },
+  "contact": {
+    "label": "联系我们",
+    "title": "开启你的音乐之旅",
+    "form": {
+      "name": "姓名",
+      "namePlaceholder": "请输入你的姓名",
+      "email": "邮箱",
+      "emailPlaceholder": "请输入你的邮箱地址",
+      "type": "需求类型",
+      "typePlaceholder": "请选择你的需求",
+      "typeOptions": {
+        "instrument": "乐器学习",
+        "vocal": "声乐学习",
+        "band": "乐队排练",
+        "performance": "活动演出",
+        "recording": "录音服务",
+        "other": "其他"
+      },
+      "message": "留言",
+      "messagePlaceholder": "请告诉我们你的想法或需求...",
+      "submit": "发送消息",
+      "success": "消息已发送，我们会尽快与你联系！"
+    },
+    "info": {
+      "wechat": "微信咨询",
+      "wechatValue": "微信号：lostinmusic0318",
+      "xiaohongshu": "小红书",
+      "xiaohongshuValue": "关注我们的小红书 @音雾里 Music Studio",
+      "hours": "营业时间",
+      "hoursValue": "周一至周日 12:00 - 20:00",
+      "address": "工作室地址",
+      "addressValue": "Scarborough, 401/404 交界"
+    }
+  },
+  "footer": {
+    "slogan": "音雾里，让音乐融进你的生活。",
+    "quickLinks": "快速导航",
+    "social": "社交媒体",
+    "wechat": "微信",
+    "xiaohongshu": "小红书",
+    "copyright": "© 2025 音雾里音乐工作室 Lost in Music Studio. All rights reserved."
+  }
+}

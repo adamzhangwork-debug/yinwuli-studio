@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(where node:*)",
+      "Bash(where npm:*)",
+      "Read(//c/Program Files/nodejs/**)",
+      "Read(//c/Program Files \\(x86\\)/**)",
+      "Read(//c/Users/Adamz/OneDrive/桌面/音雾里官网/$LOCALAPPDATA/**)",
+      "Read(//c/Users/Adamz/OneDrive/桌面/音雾里官网/$HOME/**)",
+      "Read(//c/Users/Adamz/OneDrive/桌面/音雾里官网/$APPDATA/**)",
+      "Bash(export PATH=\"/c/Program Files/nodejs:$PATH\")",
+      "Bash(npm run:*)",
+      "Bash(taskkill //F //IM node.exe)",
+      "Bash(rm -rf .next)"
+    ]
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "metadata": {
+    "title": "Lost in Music Studio | Professional Music Education & Performance",
+    "description": "Lost in Music Studio offers professional instrument lessons, vocal training, band rehearsal guidance, and live performance services. Let music flow into your life."
+  },
+  "nav": {
+    "about": "About",
+    "services": "Services",
+    "team": "Team",
+    "contact": "Contact",
+    "menuOpen": "Open menu",
+    "menuClose": "Close menu"
+  },
+  "hero": {
+    "title": "Lost in Music",
+    "subtitle": "Let Music Flow Into Your Life.",
+    "studioName": "Lost in Music Studio",
+    "cta": "Explore Our Services",
+    "scrollHint": "Scroll down"
+  },
+  "about": {
+    "label": "About Us",
+    "title": "Where Sound Finds Its Poetry",
+    "p1": "We believe music is more than technique — it's a way of life. At Lost in Music Studio, every melody carries emotion, and every practice session is a conversation with yourself.",
+    "p2": "We offer professional instrument lessons and vocal training to help every student discover their unique sound. We also provide top-tier live band performances for events of all kinds, bringing music to life's most important moments.",
+    "p3": "Here, music isn't distant — it wraps around you like mist, gently weaving itself into your everyday life.",
+    "photoAlt": "Studio photo",
+    "photoPlaceholder": "Studio Photo / 工作室照片",
+    "stats": {
+      "teachers": "Experienced Teachers",
+      "teachersNum": "5+",
+      "services": "Professional Services",
+      "servicesNum": "7",
+      "students": "Students Taught",
+      "studentsNum": "100+"
+    }
+  },
+  "services": {
+    "label": "Our Services",
+    "title": "Music Experiences Tailored for You",
+    "items": {
+      "instrument": {
+        "title": "Instrument Lessons",
+        "desc": "From drums and guitar to bass, ukulele, and piano — we offer personalized one-on-one lessons. Whether you're a complete beginner or looking to level up, we'll help you find your groove."
+      },
+      "vocal": {
+        "title": "Vocal Training",
+        "desc": "From breath control to stage presence, our vocal coaches craft personalized training plans. Whether you're into pop, R&B, or beyond, we'll help you unlock the full power of your voice."
+      },
+      "band": {
+        "title": "Band Rehearsal Practice",
+        "desc": "Professional rehearsal space and guidance for bands. We support full-band rehearsals and individual part practice, making every session count toward better chemistry."
+      },
+      "performance": {
+        "title": "Live Performance",
+        "desc": "Professional live band performances for weddings, corporate events, festivals, and more. We curate setlists to match your event's vibe, adding soul to every occasion."
+      },
+      "recording": {
+        "title": "Demo Recording",
+        "desc": "Simple demo recording space and technical support. Whether it's a solo project or a band demo, this is your first stop on the road to bringing your music to life."
+      },
+      "songwriting": {
+        "title": "Songwriting Guidance",
+        "desc": "From lyrics and melodies to full arrangements, we guide you hands-on through the process of creating your own original music. Turn the tunes in your head into songs that are truly yours."
+      },
+      "procurement": {
+        "title": "Instrument Procurement",
+        "desc": "We help students choose and source the right instruments with expert advice and trusted channels. Save time and get the gear you need at a fair price."
+      }
+    }
+  },
+  "team": {
+    "label": "Our Team",
+    "title": "Passionate Professionals on Your Musical Journey",
+    "members": {
+      "jeffrey": {
+        "name": "Jeffrey",
+        "role": "Drums Instructor",
+        "quote": "Rhythm is the heartbeat of music — every beat tells a story."
+      },
+      "frank": {
+        "name": "Frank",
+        "role": "Drums Instructor",
+        "quote": "The moment the sticks hit, nothing exists but the groove."
+      },
+      "miki": {
+        "name": "Miki",
+        "role": "Vocal Coach",
+        "quote": "Your voice is the most unique instrument you'll ever play."
+      },
+      "adam": {
+        "name": "Adam",
+        "role": "Guitar, Bass & Ukulele Instructor",
+        "quote": "Six strings, infinite possibilities."
+      },
+      "cathy": {
+        "name": "Cathy",
+        "role": "Piano Instructor",
+        "quote": "Between the black and white keys lies a world of color."
+      }
+    }
+  },
+  "contact": {
+    "label": "Contact Us",
+    "title": "Start Your Musical Journey",
+    "form": {
+      "name": "Name",
+      "namePlaceholder": "Enter your name",
+      "email": "Email",
+      "emailPlaceholder": "Enter your email address",
+      "type": "Inquiry Type",
+      "typePlaceholder": "Select your inquiry type",
+      "typeOptions": {
+        "instrument": "Instrument Lessons",
+        "vocal": "Vocal Training",
+        "band": "Band Rehearsal",
+        "performance": "Live Performance",
+        "recording": "Recording Service",
+        "other": "Other"
+      },
+      "message": "Message",
+      "messagePlaceholder": "Tell us about your goals or questions...",
+      "submit": "Send Message",
+      "success": "Message sent! We'll get back to you soon."
+    },
+    "info": {
+      "wechat": "WeChat",
+      "wechatValue": "WeChat ID: lostinmusic0318",
+      "xiaohongshu": "Xiaohongshu (RED)",
+      "xiaohongshuValue": "Follow us on Xiaohongshu @音雾里 Music Studio",
+      "hours": "Business Hours",
+      "hoursValue": "Mon - Sun 12:00 - 20:00",
+      "address": "Studio Address",
+      "addressValue": "Scarborough, 401/404"
+    }
+  },
+  "footer": {
+    "slogan": "Lost in Music — Let Music Flow Into Your Life.",
+    "quickLinks": "Quick Links",
+    "social": "Social Media",
+    "wechat": "WeChat",
+    "xiaohongshu": "Xiaohongshu",
+    "copyright": "© 2025 音雾里音乐工作室 Lost in Music Studio. All rights reserved."
+  }
+}

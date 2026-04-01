@@ -1,0 +1,238 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-primary: #fbf8f4;
+  --bg-secondary: #ffffff;
+  --bg-alt: #f5f0eb;
+  --bg-footer: #2d2a3e;
+  --accent-purple: #9b8ec4;
+  --accent-purple-deep: #7b6fa4;
+  --accent-purple-light: #e8e3f3;
+  --accent-amber: #e8a849;
+  --accent-amber-light: #fdf4e3;
+  --accent-rose: #d4a0a0;
+  --accent-amber-deep: #d4952e;
+  --text-primary: #2d2a3e;
+  --text-body: #4a4560;
+  --text-secondary: #7a7589;
+  --text-muted: #a8a3b5;
+  --text-footer: #d0cadf;
+  --border-subtle: #e0dbd5;
+  --border-card: #ede8e3;
+  --border-divide: rgba(155, 142, 196, 0.15);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  overflow-x: hidden;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-primary);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--accent-purple);
+  border-radius: 3px;
+}
+
+/* Fog particles — light theme */
+.fog-particle {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+  pointer-events: none;
+  will-change: transform, opacity;
+}
+
+.fog-particle-1 {
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, rgba(155, 142, 196, 0.15), transparent 70%);
+  animation: fogFloat 20s ease-in-out infinite;
+}
+
+.fog-particle-2 {
+  width: 350px;
+  height: 350px;
+  background: radial-gradient(circle, rgba(232, 168, 73, 0.1), transparent 70%);
+  animation: fogFloatReverse 25s ease-in-out infinite;
+}
+
+.fog-particle-3 {
+  width: 300px;
+  height: 300px;
+  background: radial-gradient(circle, rgba(212, 160, 160, 0.1), transparent 70%);
+  animation: fogFloat 30s ease-in-out infinite;
+  animation-delay: -10s;
+}
+
+@keyframes fogFloat {
+  0%, 100% {
+    transform: translate(0, 0) scale(1);
+    opacity: 0.3;
+  }
+  33% {
+    transform: translate(100px, -50px) scale(1.2);
+    opacity: 0.5;
+  }
+  66% {
+    transform: translate(-50px, 30px) scale(0.95);
+    opacity: 0.35;
+  }
+}
+
+@keyframes fogFloatReverse {
+  0%, 100% {
+    transform: translate(0, 0) scale(1.1);
+    opacity: 0.25;
+  }
+  33% {
+    transform: translate(-80px, 30px) scale(0.9);
+    opacity: 0.45;
+  }
+  66% {
+    transform: translate(60px, -40px) scale(1.15);
+    opacity: 0.3;
+  }
+}
+
+/* Mouse glow — light lavender */
+.mouse-glow {
+  position: fixed;
+  width: 600px;
+  height: 600px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(155, 142, 196, 0.12), transparent 70%);
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  z-index: 1;
+  transition: left 0.3s ease-out, top 0.3s ease-out;
+}
+
+/* Wave breathe */
+@keyframes waveBreathe {
+  0%, 100% {
+    opacity: 0.3;
+    transform: scaleY(1);
+  }
+  50% {
+    opacity: 0.6;
+    transform: scaleY(1.1);
+  }
+}
+
+/* Bounce slow for scroll indicator */
+@keyframes bounceSlow {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(10px);
+  }
+}
+
+/* Card hover glow — light theme */
+.card-glow {
+  transition: all 0.3s ease;
+}
+.card-glow:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 30px rgba(155, 142, 196, 0.15);
+  border-color: var(--accent-purple);
+  border-top: 2px solid var(--accent-purple);
+}
+
+/* Glassmorphism navbar — light */
+.glass-nav {
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  background: rgba(251, 248, 244, 0.85);
+  border-bottom: 1px solid transparent;
+}
+
+.glass-nav-scrolled {
+  background: rgba(251, 248, 244, 0.95);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .fog-particle,
+  .mouse-glow {
+    display: none !important;
+  }
+}
+
+/* Section label decoration */
+.section-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.875rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.section-label::before {
+  content: "";
+  display: block;
+  width: 24px;
+  height: 1px;
+  background: var(--accent-purple);
+}
+
+/* Form styles — light theme */
+.form-input {
+  width: 100%;
+  padding: 12px 16px;
+  background: #ffffff;
+  border: 1px solid var(--border-subtle);
+  border-radius: 8px;
+  color: var(--text-primary);
+  font-size: 0.95rem;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  outline: none;
+}
+
+.form-input:focus {
+  border-color: var(--accent-purple);
+  box-shadow: 0 0 0 3px rgba(155, 142, 196, 0.15);
+}
+
+.form-input::placeholder {
+  color: var(--text-muted);
+}
+
+/* Select dropdown */
+.form-select {
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%237A7589' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  padding-right: 40px;
+}
